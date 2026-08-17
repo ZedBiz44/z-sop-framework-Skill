@@ -90,3 +90,7 @@ Confirm:
 - completion evidence, storage location, tracking record, recipient, and unresolved items are stated;
 - Notion metadata matches database properties when applicable;
 - obsolete, temporary, duplicated, and invented information is absent.
+
+## Governance and Operational Records
+
+The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-sop-framework-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
