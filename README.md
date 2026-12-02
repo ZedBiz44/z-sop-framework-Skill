@@ -2,6 +2,15 @@
 
 This repository is the technical source of truth for `z-sop-framework`, which creates, rewrites, consolidates, or reviews clear, evergreen ZedBiz procedures that people and AI agents can execute.
 
+Do not use this skill to publish an unapproved procedure or invent a working process. Keep secrets out of SOPs and preserve the applicable approval boundaries.
+
+## Maintained Notion SOP
+
+- [Z-SOP-Framework-Skill-SOP](https://app.notion.com/p/3b2a3e33d5818049b345f8ce1644b78b)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## When to Use This Skill
 
 - Create a new operational procedure from an approved workflow, notes, or observed practice.
